@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080">
+<rect width="1080" height="1080" fill="#f5f2e9"/>
+<circle cx="980" cy="88" r="165" fill="#d8e4cf"/>
+<g font-family="Malgun Gothic, sans-serif" fill="#263f33">
+<text x="76" y="103" font-size="25" letter-spacing="3">몸을봄 · 토스에서 만나요</text>
+<text x="72" y="240" font-size="74" font-weight="700" letter-spacing="-4">어제도 피곤했나?</text>
+<text x="72" y="336" font-size="74" font-weight="700" letter-spacing="-4">기억 대신 한 줄.</text>
+<rect x="74" y="404" width="932" height="362" rx="24" fill="#fffdf7" stroke="#c9d2bf" stroke-width="2"/>
+<text x="118" y="467" font-size="23" fill="#687860">오늘의 기록 예시</text>
+<path d="M118 491H962 M118 579H962 M118 671H962" stroke="#dbe1d2" stroke-width="2"/>
+<text x="118" y="553" font-size="38">잠을 설쳤다.</text>
+<text x="118" y="644" font-size="38">오후에는 조금 피곤했다.</text>
+<text x="118" y="729" font-size="25" fill="#687860">길게 쓰지 않아도 괜찮아요.</text>
+<text x="76" y="841" font-size="28">생리 날짜 · 몸 상태 · 하루 메모를 한곳에</text>
+<rect x="74" y="887" width="932" height="90" rx="18" fill="#263f33"/>
+<text x="540" y="945" text-anchor="middle" font-size="33" fill="#fffdf7" font-weight="700">토스에서 ‘몸을봄’ 검색</text>
+<text x="76" y="1030" font-size="20" fill="#65725d">직접 만든 앱 소개 · 기록 예시이며 실제 앱 화면이 아닙니다</text>
+</g></svg>
